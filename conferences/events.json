@@ -138,6 +138,15 @@
       "description": "Official event information: https://www.aacr.org/meeting/aacr-special-conference-in-cancer-research-cancer-biology-informed-radioligand-therapy/"
     },
     {
+      "uid": "biotech-showcase-2027@conference-watch.scherel88",
+      "title": "Biotech Showcase",
+      "start_date": "2027-01-11",
+      "end_date": "2027-01-14",
+      "location": "Hilton San Francisco Union Square, San Francisco, California, USA",
+      "url": "https://informaconnect.com/biotech-showcase/",
+      "description": "Organizer-confirmed dates and venue. Official source: https://informaconnect.com/biotech-showcase/"
+    },
+    {
       "uid": "jpm-2027@conference-watch.scherel88",
       "title": "J.P. Morgan Healthcare Conference",
       "start_date": "2027-01-11",
@@ -336,6 +345,15 @@
       "description": "Official event information: https://lbx-summit.com/venue-accommodation/"
     },
     {
+      "uid": "aacr-industry-partnering-2027@conference-watch.scherel88",
+      "title": "AACR Oncology Industry Partnering Event: From Cancer Discoveries to Patients",
+      "start_date": "2027-04-01",
+      "end_date": "2027-04-03",
+      "location": "Orange County Convention Center, Orlando, Florida, USA",
+      "url": "https://www.aacr.org/meeting/aacr-oncology-industry-partnering-event/",
+      "description": "Organizer-confirmed dates and venue. Official source: https://www.aacr.org/meeting/aacr-oncology-industry-partnering-event/"
+    },
+    {
       "uid": "aacr-2027@conference-watch.scherel88",
       "title": "AACR Annual Meeting",
       "start_date": "2027-04-02",
@@ -487,6 +505,15 @@
       "location": "Omni New Haven Hotel at Yale, 155 Temple Street, New Haven, Connecticut, USA",
       "url": "https://pmwcintl.com/east/",
       "description": "PMWC 2027 Yale (East Coast), June 24–25, 2027. Official event source: https://pmwcintl.com/east/ ; corroborated by Yale School of Medicine: https://medicine.yale.edu/event/precision-medicine-world-conference-2027/ . End date in calendar is exclusive."
+    },
+    {
+      "uid": "aacr-inflammation-cancer-2027@conference-watch.scherel88",
+      "title": "AACR Conference: Inflammation and Cancer: From Immune Defense to Immune Escape",
+      "start_date": "2027-06-25",
+      "end_date": "2027-06-28",
+      "location": "Westin San Diego Bayview, San Diego, California, USA",
+      "url": "https://www.aacr.org/meeting/inflammation-and-cancer/",
+      "description": "Organizer-confirmed dates and venue. Official source: https://www.aacr.org/meeting/inflammation-and-cancer/"
     },
     {
       "uid": "esmo-gastrointestinal-cancers-congress-2027@conference-watch.scherel88",
