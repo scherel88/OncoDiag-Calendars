@@ -453,6 +453,15 @@
       "description": "Official event source: https://2027.eshg.org/general-information/location-venue/. Venue may be pending when only city is shown."
     },
     {
+      "uid": "eacr-annual-congress-2027@conference-watch.scherel88",
+      "title": "EACR Annual Congress: Innovative Cancer Science",
+      "start_date": "2027-06-14",
+      "end_date": "2027-06-18",
+      "location": "Bilbao Exhibition Centre (BEC), Barakaldo, Spain",
+      "url": "https://2027.eacr.org/",
+      "description": "June 14–17, 2027. Organizer announcement: https://network.febs.org/posts/eacr-2027-abstract-submission-opening-soon ; venue confirmation: https://bilbaoexhibitioncentre.com/en/eventos/eacr-2027-congress/ . Abstract deadline March 2, 2027."
+    },
+    {
       "uid": "esmo-gynaecological-cancers-congress-2027@conference-watch.scherel88",
       "title": "ESMO Gynaecological Cancers Congress",
       "start_date": "2027-06-16",
