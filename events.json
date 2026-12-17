@@ -970,5 +970,14 @@
     "start": "2026-12-02T16:00:00-05:00",
     "webcast": "https://investors.adaptivebiotech.com/events/event-details/piper-sandler-38th-annual-healthcare-conference",
     "source": "https://investors.adaptivebiotech.com/news-releases/news-release-details/adaptive-biotechnologies-participate-upcoming-investor-3"
+  },
+  {
+    "event_id": "illumina-jpm-healthcare-2027-01-11",
+    "company": "Illumina",
+    "title": "Illumina — 45th Annual J.P. Morgan Healthcare Conference",
+    "fiscal_year": 2027,
+    "start": "2027-01-11T10:30:00-08:00",
+    "webcast": "https://jpmorgan.metameetings.net/events/healthcare27/sessions/320572-illumina-inc/webcast/public",
+    "source": "https://www.illumina.com/company/news-center/press-releases/press-release-details.html?newsid=29481"
   }
 ]
