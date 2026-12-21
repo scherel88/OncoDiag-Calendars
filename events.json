@@ -979,5 +979,23 @@
     "start": "2027-01-11T10:30:00-08:00",
     "webcast": "https://jpmorgan.metameetings.net/events/healthcare27/sessions/320572-illumina-inc/webcast/public",
     "source": "https://www.illumina.com/company/news-center/press-releases/press-release-details.html?newsid=29481"
+  },
+  {
+    "event_id": "grail-jpm-healthcare-2027-01-13",
+    "company": "GRAIL",
+    "title": "GRAIL — 45th Annual J.P. Morgan Healthcare Conference",
+    "fiscal_year": 2027,
+    "start": "2027-01-13T11:15:00-08:00",
+    "webcast": "https://investors.grail.com/",
+    "source": "https://grail.com/press-releases/grail-to-present-at-the-j-p-morgan-2027-healthcare-conference/"
+  },
+  {
+    "event_id": "twist-jpm-healthcare-2027-01-13",
+    "company": "Twist Bioscience",
+    "title": "Twist Bioscience — 45th Annual J.P. Morgan Healthcare Conference",
+    "fiscal_year": 2027,
+    "start": "2027-01-13T15:45:00-08:00",
+    "webcast": "https://jpmorgan.metameetings.net/events/healthcare27/sessions/320834-twist-bioscience-corporation/webcast/public",
+    "source": "https://investors.twistbioscience.com/news-releases/news-release-details/twist-bioscience-present-jp-morgan-2027-healthcare-conference"
   }
 ]
