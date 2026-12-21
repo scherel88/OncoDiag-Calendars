@@ -408,6 +408,15 @@
       "description": "Organizer-confirmed dates and location for ESMO Breast Cancer, 2027-05-12 through the day before 2027-05-15. Official source: https://www.esmo.org/about-esmo-meetings/esmo-congresses/"
     },
     {
+      "uid": "ats-international-2027@conference-watch.scherel88",
+      "title": "American Thoracic Society International Conference",
+      "start_date": "2027-05-14",
+      "end_date": "2027-05-20",
+      "location": "Ernest N. Morial Convention Center, New Orleans, Louisiana, USA",
+      "url": "https://site.thoracic.org/events/ats-2027-international-conference",
+      "description": "Official ATS conference May 14–19, 2027; venue confirmed by ATS exhibitor resources. DELFI Diagnostics lists participation."
+    },
+    {
       "uid": "cruk-early-diagnosis-2027@conference-watch.scherel88",
       "title": "Cancer Research UK Early Diagnosis Conference",
       "start_date": "2027-05-18",
