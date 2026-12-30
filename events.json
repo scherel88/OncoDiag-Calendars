@@ -997,5 +997,95 @@
     "start": "2027-01-13T15:45:00-08:00",
     "webcast": "https://jpmorgan.metameetings.net/events/healthcare27/sessions/320834-twist-bioscience-corporation/webcast/public",
     "source": "https://investors.twistbioscience.com/news-releases/news-release-details/twist-bioscience-present-jp-morgan-2027-healthcare-conference"
+  },
+  {
+    "event_id": "10x-genomics-jpm-healthcare-2027-01-11",
+    "company": "10x Genomics",
+    "title": "10x Genomics — 45th Annual J.P. Morgan Healthcare Conference",
+    "fiscal_year": 2027,
+    "start": "2027-01-11T09:00:00-08:00",
+    "webcast": "https://investors.10xgenomics.com/",
+    "source": "https://www.prnewswire.com/news-releases/10x-genomics-to-present-at-the-45th-annual-jp-morgan-healthcare-conference-302975394.html"
+  },
+  {
+    "event_id": "tempus-ai-jpm-healthcare-2027-01-11",
+    "company": "Tempus AI",
+    "title": "Tempus AI — 45th Annual J.P. Morgan Healthcare Conference",
+    "fiscal_year": 2027,
+    "start": "2027-01-11T10:30:00-08:00",
+    "webcast": "https://investors.tempus.com/",
+    "source": "https://www.tempus.com/news/pr/tempus-to-present-at-the-2027-j-p-morgan-healthcare-conference/"
+  },
+  {
+    "event_id": "neogenomics-jpm-healthcare-2027-01-11",
+    "company": "NeoGenomics",
+    "title": "NeoGenomics — 45th Annual J.P. Morgan Healthcare Conference",
+    "fiscal_year": 2027,
+    "start": "2027-01-11T16:30:00-08:00",
+    "webcast": "https://jpmorgan.metameetings.net/events/healthcare27/sessions/320775-neogenomics-inc/webcast/public",
+    "source": "https://ir.neogenomics.com/news-events/press-releases/detail/347/neogenomics-to-participate-in-the-45th-annual-j-p-morgan-healthcare-conference"
+  },
+  {
+    "event_id": "veracyte-jpm-healthcare-2027-01-12",
+    "company": "Veracyte",
+    "title": "Veracyte — 45th Annual J.P. Morgan Healthcare Conference",
+    "fiscal_year": 2027,
+    "start": "2027-01-12T09:00:00-08:00",
+    "webcast": "https://investor.veracyte.com/events-presentations",
+    "source": "https://www.globenewswire.com/news-release/2026/12/29/3428017/0/en/veracyte-to-participate-in-the-j-p-morgan-2027-healthcare-conference.html"
+  },
+  {
+    "event_id": "thermo-fisher-scientific-jpm-healthcare-2027-01-12",
+    "company": "Thermo Fisher Scientific",
+    "title": "Thermo Fisher Scientific — 45th Annual J.P. Morgan Healthcare Conference",
+    "fiscal_year": 2027,
+    "start": "2027-01-12T09:45:00-08:00",
+    "webcast": "https://jpmorgan.metameetings.net/events/healthcare27/sessions/320621-thermo-fisher-scientific-inc/webcast/public",
+    "source": "https://ir.thermofisher.com/investors/news-events/events/event-details/default.aspx/1000/"
+  },
+  {
+    "event_id": "natera-jpm-healthcare-2027-01-12",
+    "company": "Natera",
+    "title": "Natera — 45th Annual J.P. Morgan Healthcare Conference",
+    "fiscal_year": 2027,
+    "start": "2027-01-12T14:15:00-08:00",
+    "webcast": "https://investor.natera.com/",
+    "source": "https://investor.natera.com/news/news-details/2026/Natera-to-Participate-in-the-45th-Annual-J-P--Morgan-Healthcare-Conference/default.aspx"
+  },
+  {
+    "event_id": "labcorp-jpm-healthcare-2027-01-12",
+    "company": "Labcorp",
+    "title": "Labcorp — 45th Annual J.P. Morgan Healthcare Conference",
+    "fiscal_year": 2027,
+    "start": "2027-01-12T15:00:00-08:00",
+    "webcast": "https://jpmorgan.metameetings.net/events/healthcare27/sessions/320785-labcorp-holdings-inc/webcast/public",
+    "source": "https://www.labcorp.com/education-events/press-releases/labcorp-speak-45th-annual-jp-morgan-healthcare-conference"
+  },
+  {
+    "event_id": "element-biosciences-jpm-healthcare-2027-01-13",
+    "company": "Element Biosciences",
+    "title": "Element Biosciences — 45th Annual J.P. Morgan Healthcare Conference (public webcast not announced)",
+    "fiscal_year": 2027,
+    "start": "2027-01-13T11:00:00-08:00",
+    "webcast": "https://www.elementbiosciences.com/news/element-biosciences-to-present-at-the-45th-annual-jp-morgan-healthcare-conference",
+    "source": "https://www.elementbiosciences.com/news/element-biosciences-to-present-at-the-45th-annual-jp-morgan-healthcare-conference"
+  },
+  {
+    "event_id": "adaptive-biotechnologies-jpm-healthcare-2027-01-13",
+    "company": "Adaptive Biotechnologies",
+    "title": "Adaptive Biotechnologies — 45th Annual J.P. Morgan Healthcare Conference",
+    "fiscal_year": 2027,
+    "start": "2027-01-13T11:15:00-08:00",
+    "webcast": "https://jpmorgan.metameetings.net/events/healthcare27/sessions/320684-adaptive-biotechnologies/webcast/public",
+    "source": "https://investors.adaptivebiotech.com/news-events/events"
+  },
+  {
+    "event_id": "billiontoone-jpm-healthcare-2027-01-13",
+    "company": "BillionToOne",
+    "title": "BillionToOne — 45th Annual J.P. Morgan Healthcare Conference",
+    "fiscal_year": 2027,
+    "start": "2027-01-13T14:15:00-08:00",
+    "webcast": "https://jpmorgan.metameetings.net/events/healthcare27/sessions/320829-billiontoone-inc/webcast/public",
+    "source": "https://www.billiontoone.com/news-media/billiontoone-to-participate-in-the-45th-annual-j-p-morgan-healthcare-conference"
   }
 ]
